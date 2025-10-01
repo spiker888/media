@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1077762486945",
+    "project_id": "media-discover-123",
+    "storage_bucket": "media-discover-123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077762486945:android:dc8c69e016963b065476e0",
+        "android_client_info": {
+          "package_name": "com.example.media_discover"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtQj6Xw5npVLjpiXEnZ451FORlrfOlMAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
